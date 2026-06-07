@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Microsoft / MSN Classic Butterfly Vector Drawing -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.1"
+        android:scaleY="1.1">
+        
+        <!-- Top Left Wing: Sky Blue / Cyan (#0093E9) -->
+        <path
+            android:fillColor="#0078D7"
+            android:pathData="M52.0,52.5 C49.0,38.0 32.0,26.0 24.0,32.0 C16.0,38.0 23.0,52.0 42.0,56.0 C46.0,56.8 51.0,55.0 52.0,52.5 Z" />
+            
+        <!-- Top Right Wing: Red / Crimson (#E81123) -->
+        <path
+            android:fillColor="#E81123"
+            android:pathData="M56.0,52.5 C59.0,38.0 76.0,26.0 84.0,32.0 C92.0,38.0 85.0,52.0 66.0,56.0 C62.0,56.8 57.0,55.0 56.0,52.5 Z" />
+            
+        <!-- Bottom Left Wing: Bright Green (#00B050) -->
+        <path
+            android:fillColor="#00B050"
+            android:pathData="M53.0,55.5 C51.0,66.0 34.0,78.0 27.0,72.0 C20.0,66.0 32.0,56.0 45.0,55.0 C48.5,54.7 52.0,54.5 53.0,55.5 Z" />
+            
+        <!-- Bottom Right Wing: Honey Yellow (#FFB900) -->
+        <path
+            android:fillColor="#FFB900"
+            android:pathData="M55.0,55.5 C57.0,66.0 74.0,78.0 81.0,72.0 C88.0,66.0 76.0,56.0 63.0,55.0 C59.5,54.7 56.0,54.5 55.0,55.5 Z" />
+            
+        <!-- Little Butterfly Antennae & Head -->
+        <path
+            android:fillColor="#555555"
+            android:pathData="M54.0,46.0 C55.1,46.0 56.0,45.1 56.0,44.0 C56.0,42.9 55.1,42.0 54.0,42.0 C52.9,42.0 52.0,42.9 52.0,44.0 C52.0,45.1 52.9,46.0 54.0,46.0 Z" />
+            
+        <path
+            android:strokeColor="#555555"
+            android:strokeWidth="1.2"
+            android:pathData="M52.0,42.0 Q48.0,36.0 45.0,37.0" />
+            
+        <path
+            android:strokeColor="#555555"
+            android:strokeWidth="1.2"
+            android:pathData="M56.0,42.0 Q60.0,36.0 63.0,37.0" />
+    </group>
+</vector>

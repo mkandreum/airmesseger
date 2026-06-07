@@ -1,0 +1,6 @@
+{
+  "name": "MSN Messenger 2009",
+  "description": "Una recreación casi exacta de Windows Live Messenger 2009 con la estética completa de Microsoft Aero Glass, fondos de ondas Aurora de Windows Vista, efectos de cristal esmerilado, zumbidos con agitación física de pantalla, nítidos sonidos sintetizados de la época, avatares brillantes de cristal y chat en vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
